@@ -110,7 +110,7 @@ var FS = {
   },
   '/systems/system-01.service': {
     type: 'file',
-    content: 'NAME: Threat Risk Assessment Platform\nSTATUS: PRODUCTION\nDESC: Threat risk assessment for Critical Information Infrastructure. 260+ releases. Solo full-stack.\nSTACK: EKS, FastAPI, Bedrock, DynamoDB, Terraform, GitOps\nSCOPE LIMIT: AI-for-Security, not Security-of-AI. Government context.'
+    content: 'NAME: Threat Risk Assessment Platform\nSTATUS: PRODUCTION\nDESC: Threat risk assessment for Critical Information Infrastructure. 260+ releases. Solo full-stack.\nSTACK: EKS, FastAPI, Bedrock, DynamoDB, Terraform, GitOps\nSCOPE LIMIT: AI-for-Security, not Security-of-AI.'
   },
   '/systems/system-02.service': {
     type: 'file',
