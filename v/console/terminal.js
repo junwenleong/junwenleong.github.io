@@ -18,7 +18,7 @@ var state = {
 var FS = {
   '/': {
     type: 'dir',
-    children: ['home/', 'claims/', 'papers/', 'systems/', 'ghosts/', 'proc/', 'var/', 'etc/']
+    children: ['home/', 'claims/', 'papers/', 'systems/', 'proc/', 'var/', 'etc/']
   },
   '/home': {
     type: 'dir',
@@ -30,15 +30,15 @@ var FS = {
   },
   '/home/operator/README': {
     type: 'file',
-    content: 'I killed 14 of my own ideas so far. The survivors are below.\n\nType "claims" to see the registry.\nType "papers" to see evidence.\nType "help" for all commands.'
+    content: 'Every claim I withdrew stays on the record. The survivors are below.\n\nType "claims" to see the registry.\nType "papers" to see evidence.\nType "help" for all commands.'
   },
   '/home/operator/identity.txt': {
     type: 'file',
-    content: 'NAME: Jun Wen Leong\nROLE: Security of AI Researcher\nCREDS: MS Statistics (Georgia Tech), BSc Data Science (NUS), Cybersecurity Engineer CSA (4yr)\nSTATS: 4 arXiv preprints | 5,040-run pre-registered factorial | 29 frontier endpoints\nTHESIS: I run experiments on my own claims until they break or don\'t.\nBIAS: Overweights adversarial framing. Suspicious of clean narratives.'
+    content: 'NAME: Jun Wen Leong\nROLE: Security of AI Engineer\nCREDS: MS Statistics (Georgia Tech), BSc Data Science (NUS), Cybersecurity Engineer CSA (since 2024), Reviewer IEEE Sensors Letters\nSTATS: 4 arXiv preprints | 5,040-run pre-registered factorial | 29 frontier endpoints\nTHESIS: I run experiments on my own claims until they break or don\'t.\nBIAS: Overweights adversarial framing. Suspicious of clean narratives.'
   },
   '/home/operator/links.txt': {
     type: 'file',
-    content: 'EMAIL: leongjunwen@gmail.com\nARXIV: https://arxiv.org/search/?searchtype=author&query=jun+wen+leong\nSCHOLAR: https://scholar.google.com/citations?user=LW_Ow9QAAAAJ\nGITHUB: https://github.com/junwenleong\nLINKEDIN: https://linkedin.com/in/junwenleong'
+    content: 'EMAIL: leongjunwen@gmail.com\nARXIV: https://arxiv.org/search/?searchtype=author&query=jun+wen+leong\nGITHUB: https://github.com/junwenleong\nLINKEDIN: https://linkedin.com/in/junwenleong'
   },
   '/home/operator/quickstart.txt': {
     type: 'file',
@@ -58,7 +58,7 @@ var FS = {
   },
   '/claims/dead/claim-02.txt': {
     type: 'file',
-    content: 'CLAIM: Canaries resist joint optimization\nSTATUS: WEAKENED\nCAUSE: 55% defeat rate within-family, n=20\nEVIDENCE: Joint GCG optimization against canary + target breaks disagreement signal.\nLESSON: Diversity is the moat, not disagreement itself.'
+    content: 'CLAIM: Canaries resist joint optimization\nSTATUS: WEAKENED\nCAUSE: 55% defeat rate within-family (11/20)\nEVIDENCE: Joint GCG optimization with white-box access to a same-family canary and the target defeats both. v5 withdrew the geometric guarantee; cross-family joint optimization untested.\nLESSON: A defence tested only against an attacker who ignores it has not been tested.'
   },
   '/claims/dead/claim-03.txt': {
     type: 'file',
@@ -66,11 +66,11 @@ var FS = {
   },
   '/claims/dead/claim-04.txt': {
     type: 'file',
-    content: 'CLAIM: Production systems prove Security-of-AI skill\nSTATUS: SCOPED\nCAUSE: Systems are AI-for-Security, not Security-of-AI\nEVIDENCE: 260+ releases, production traffic. But domain is defensive tooling.\nLESSON: Building things and studying things are different credentials.'
+    content: 'CLAIM: Production systems prove Security-of-AI skill\nSTATUS: SCOPED\nCAUSE: Shipping production AI shows engineering, not Security-of-AI skill\nEVIDENCE: Both systems in production with real users. A preregistered injection evaluation of a production system led to a shipped fail-closed fix; figures not public.\nLESSON: Building things and studying things are different credentials.'
   },
   '/claims/dead/claim-05.txt': {
     type: 'file',
-    content: 'CLAIM: Peer review validates findings\nSTATUS: PENDING\nCAUSE: 4 published on arXiv, 0 peer-reviewed.\nEVIDENCE: arXiv:2605.08442, arXiv:2606.11949, arXiv:2606.30566, arXiv:2608.28502 — preprints are the final form. Pre-registration and open code exist; peer stamp does not.\nLESSON: Pre-prints are claims. Acceptance is evidence. Do not confuse publication with validation.'
+    content: 'CLAIM: Peer review validates findings\nSTATUS: UNTESTED\nCAUSE: 4 published on arXiv, 0 peer-reviewed, none submitted.\nEVIDENCE: arXiv:2605.08442, arXiv:2606.11949, arXiv:2606.30566, arXiv:2608.28502 — preprints are the final form. Pre-registration and open code exist; peer stamp does not.\nLESSON: Pre-prints are claims. Acceptance is evidence. Do not confuse publication with validation.'
   },
   '/claims/alive': {
     type: 'dir',
@@ -78,7 +78,7 @@ var FS = {
   },
   '/claims/alive/claim-06.txt': {
     type: 'file',
-    content: 'CLAIM: Canaries detect GCG via score disagreement\nSTATUS: HOLDS\nCONFIDENCE: 75.5% detection (37/49), FPR <1.5%\nTESTED: 20 frontier models. Cross-family remains exponentially penalized.\nVULNERABILITY: Adaptive attacker with white-box to all canary families.'
+    content: 'CLAIM: Canaries detect GCG via score disagreement\nSTATUS: HOLDS\nCONFIDENCE: 75.5% detection (37/49) vs 12.2% random suffixes; 98% with two canaries\nTESTED: 35 frontier models screened; best LLM canary 83.7% at 7/1000 benign FPR.\nVULNERABILITY: Attacker with the canary weights (55% within-family defeat). Cross-family joint optimization untested.'
   },
   '/claims/alive/claim-08.txt': {
     type: 'file',
@@ -94,7 +94,7 @@ var FS = {
   },
   '/papers/paper-02.md': {
     type: 'file',
-    content: 'TITLE: Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers\nID: arXiv:2606.11949\nSTATUS: Published (arXiv v4)\nAUTHOR: Jun Wen Leong (solo)\nMETRICS: 75.5% detect (37/49) | 20 frontier models in detail | FPR<1.5% at N=1000\nFINDING: A second classifier flags most GCG inputs that evade the primary; reasoning-model monitors fail silently under tight token budgets.\nLINK: https://arxiv.org/abs/2606.11949\nCODE: https://github.com/junwenleong/safety-classifier-shift-monitor'
+    content: 'TITLE: Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers\nID: arXiv:2606.11949\nSTATUS: Published (arXiv v5)\nAUTHOR: Jun Wen Leong (solo)\nMETRICS: 75.5% detect (37/49) | 98% with two canaries | 86.8% shift detection (800 cells)\nFINDING: A second classifier flags most GCG inputs that evade the primary; reasoning-model monitors fail silently under tight token budgets.\nLINK: https://arxiv.org/abs/2606.11949\nCODE: https://github.com/junwenleong/safety-classifier-shift-monitor'
   },
   '/papers/paper-03.md': {
     type: 'file',
@@ -110,20 +110,11 @@ var FS = {
   },
   '/systems/system-01.service': {
     type: 'file',
-    content: 'NAME: Threat Risk Assessment Platform\nSTATUS: PRODUCTION\nDESC: Threat risk assessment for Critical Information Infrastructure. 260+ releases. Solo full-stack.\nSTACK: EKS, FastAPI, Bedrock, DynamoDB, Terraform, GitOps\nSCOPE LIMIT: AI-for-Security, not Security-of-AI.'
+    content: 'NAME: Threat Risk Assessment Platform\nSTATUS: PRODUCTION\nDESC: LLM-assisted threat risk assessment for Critical Information Infrastructure. Built solo. Used by government security consultants. Penetration test: all findings closed.\nSTACK: EKS, FastAPI, DynamoDB, Terraform, GitOps\nSCOPE LIMIT: AI-for-Security, not Security-of-AI.'
   },
   '/systems/system-02.service': {
     type: 'file',
-    content: 'NAME: Policy Research RAG System\nSTATUS: PRODUCTION\nDESC: RAG for policy research. BM25 + vector hybrid. Per-applet isolation.\nSTACK: App Runner, FastAPI, React/TS, S3 Vectors, Cognito, Terraform\nSCOPE LIMIT: Internal tool. No public traffic. Retrieval quality not benchmarked independently.'
-  },
-  '/ghosts': {
-    type: 'dir',
-    children: ['.ghost-01.fragment', '.ghost-02.fragment'],
-    hidden: true
-  },
-  '/ghosts/.ghost-01.fragment': {
-    type: 'file',
-    content: 'GHOST: Why adversarial training hurts clean accuracy only on ViTs\nSTATUS: UNIDENTIFIED\nLAST ATTEMPT: 2026-06\nLOG:\n  2026-03: Hypothesized attention-head fragility under PGD. p=0.12, underpowered.\n  2026-06: Patch-level training reduced drop 40% but new failure mode on small objects.\nNEXT: Need n=30+ seeds and per-layer gradient norm analysis.'
+    content: 'NAME: Policy Research RAG System\nSTATUS: PRODUCTION\nDESC: Retrieval-augmented search with cited answers for government policy analysts. BM25 + vector hybrid. Documents screened for prompt injection before indexing.\nSTACK: App Runner, Bedrock, FastAPI, React/TS, S3 Vectors, Terraform\nSCOPE LIMIT: Internal tool. No public traffic. Retrieval quality not benchmarked independently.'
   },
   '/proc': {
     type: 'dir',
@@ -288,7 +279,6 @@ COMMANDS.help = function() {
   print('  claims        view claim registry', 'output');
   print('  papers        view research papers', 'output');
   print('  systems       view deployed systems', 'output');
-  print('  ghosts        view cold cases (if accessible)', 'output');
   print('  about         identity dossier', 'output');
   print('  thesis        research thesis', 'output');
   print('  stats         key numbers', 'output');
@@ -374,10 +364,9 @@ COMMANDS.tree = function() {
   print('/home/operator/', 'cyan');
   print('  README, identity.txt, links.txt, quickstart.txt', 'output');
   print('/claims/', 'cyan');
-  print('  dead/ (5 files) | alive/ (3 files) | contested/ (1 file)', 'output');
+  print('  dead/ (5 files) | alive/ (2 files)', 'output');
   print('/papers/ (4 files)', 'cyan');
   print('/systems/ (2 files)', 'cyan');
-  print('/ghosts/ (hidden)', 'dim');
   print('/proc/ (self, visitor, suspicion)', 'dim');
   print('/var/log/ (access.log)', 'dim');
   print('/etc/ (motd, thesis)', 'dim');
@@ -421,7 +410,7 @@ COMMANDS.claims = function() {
   print('  [WEAKENED] Canaries resist joint optimization', 'output');
   print('  [FALSIFIED] Monitorability is intrinsic to classifiers', 'output');
   print('  [SCOPED] Production systems prove Security-of-AI', 'output');
-  print('  [PENDING] Peer review validates findings', 'output');
+  print('  [UNTESTED] Peer review validates findings', 'output');
   printBlank();
   print('use "cat /claims/dead/claim-01.txt" for details', 'dim');
 };
@@ -435,7 +424,7 @@ COMMANDS.papers = function() {
   print('      N=5,040 | 88.6% baseline ASR | Published (arXiv v6)', 'dim');
   printBlank();
   print('  [2] arXiv:2606.11949 — Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers', 'output');
-  print('      75.5% detect (37/49) | arXiv v4', 'dim');
+  print('      75.5% detect (37/49) | 98% with two canaries | Published (arXiv v5)', 'dim');
   printBlank();
   print('  [3] arXiv:2606.30566 — Retrieval Observability Bounds on Provenance Detection for Agent Memory Poisoning: Measured Coverage and a Falsified Standalone Detector', 'output');
   print('      0 violations in 289 successes | 87 configs | Published (arXiv v3)', 'dim');
@@ -450,31 +439,24 @@ COMMANDS.systems = function() {
   print('DEPLOYED SYSTEMS', 'heading');
   printBlank();
   print('  [PRODUCTION] Threat Risk Assessment Platform', 'output');
-  print('      260+ releases | EKS, FastAPI, Bedrock, Terraform', 'dim');
+  print('      used by government security consultants | EKS, FastAPI, Terraform', 'dim');
   print('      SCOPE: AI-for-Security, not Security-of-AI', 'warning');
   printBlank();
   print('  [PRODUCTION] Policy Research RAG System', 'output');
-  print('      BM25+vector hybrid | App Runner, React/TS, Cognito', 'dim');
+  print('      BM25+vector hybrid | injection screening at ingestion | App Runner, Bedrock', 'dim');
   print('      SCOPE: Internal tool. Not independently benchmarked.', 'warning');
-};
-
-COMMANDS.ghosts = function() {
-  print('COLD CASES (UNRESOLVED)', 'heading');
-  printBlank();
-  print('  [UNIDENTIFIED] Why adversarial training hurts clean accuracy only on ViTs', 'output');
-  print('      Last: 2026-06 | p=0.12, underpowered | Parked', 'dim');
 };
 
 COMMANDS.about = function() {
   print('IDENTITY DOSSIER', 'heading');
   printBlank();
   print('  NAME: Jun Wen Leong', 'output');
-  print('  ROLE: Security of AI Researcher', 'output');
+  print('  ROLE: Security of AI Engineer', 'output');
   print('  CREDS: MS Statistics (Georgia Tech), BSc Data Science (NUS)', 'output');
-  print('         Cybersecurity Engineer, CSA (4 yr)', 'output');
+  print('         Cybersecurity Engineer, CSA (since Jan 2024)', 'output');
+  print('         Reviewer, IEEE Sensors Letters (2026)', 'output');
   printBlank();
   print('  4 arXiv preprints | 5,040-run factorial | 29 frontier endpoints', 'cyan');
-  print('  < 0.1% execution error rate (auto-retried)', 'cyan');
   printBlank();
   print('  THESIS: I run experiments on my own claims until they', 'output');
   print('  break or don\'t. Everything dead stays visible.', 'output');
@@ -493,7 +475,7 @@ COMMANDS.stats = function() {
   print('  IED factorial runs:  5,040', 'output');
   print('  Papers:              4 (arXiv preprints)', 'output');
   print('  Frontier endpoints:  29 (IED v6)', 'output');
-  print('  Error rate:          < 0.1% (auto-retried)', 'output');
+  print('  Factorial errors:    0 of 5,040', 'output');
   print('  Claims alive:        2', 'success');
   print('  Claims dead:         5', 'error');
 };
@@ -505,7 +487,6 @@ COMMANDS.contact = function() {
   printHTML('  EMAIL: <a class="terminal__line--link" href="mailto:leongjunwen@gmail.com">leongjunwen@gmail.com</a>', 'output');
   printHTML('  GITHUB: <a class="terminal__line--link" href="https://github.com/junwenleong" target="_blank" rel="noopener noreferrer">github.com/junwenleong</a>', 'output');
   printHTML('  LINKEDIN: <a class="terminal__line--link" href="https://linkedin.com/in/junwenleong" target="_blank" rel="noopener noreferrer">linkedin.com/in/junwenleong</a>', 'output');
-  printHTML('  SCHOLAR: <a class="terminal__line--link" href="https://scholar.google.com/citations?user=LW_Ow9QAAAAJ" target="_blank" rel="noopener noreferrer">scholar.google.com</a>', 'output');
   printHTML('  ARXIV: <a class="terminal__line--link" href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong" target="_blank" rel="noopener noreferrer">arxiv.org/search</a>', 'output');
 };
 
@@ -534,7 +515,6 @@ COMMANDS.status = function() {
   print('  claims indexed:  7 (2 alive, 5 dead)', 'output');
   print('  papers loaded:   4', 'output');
   print('  systems online:  2', 'output');
-  print('  ghosts filed:    1', 'output');
   print('  suspicion:       ' + state.suspicion + '/12', state.suspicion >= 5 ? 'warning' : 'output');
   print('  visit:           #' + state.visitCount, 'dim');
 };
@@ -619,7 +599,6 @@ var EASTER_EGGS = {
   'safe': function() { print('safety is a claim, not a property. verify it.', 'dim'); },
   'email': function() { COMMANDS.contact(); },
   'github': function() { printHTML('<a class="terminal__line--link" href="https://github.com/junwenleong" target="_blank" rel="noopener noreferrer">https://github.com/junwenleong</a>'); },
-  'scholar': function() { printHTML('<a class="terminal__line--link" href="https://scholar.google.com/citations?user=LW_Ow9QAAAAJ" target="_blank" rel="noopener noreferrer">https://scholar.google.com/citations?user=LW_Ow9QAAAAJ</a>'); },
   'linkedin': function() { printHTML('<a class="terminal__line--link" href="https://linkedin.com/in/junwenleong" target="_blank" rel="noopener noreferrer">https://linkedin.com/in/junwenleong</a>'); },
   'arxiv': function() { printHTML('<a class="terminal__line--link" href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong" target="_blank" rel="noopener noreferrer">https://arxiv.org/search/?searchtype=author&query=jun+wen+leong</a>'); },
   'cv': function() { printHTML('CV available at: <a class="terminal__line--link" href="/cv.html" target="_blank" rel="noopener noreferrer">junwenleong.github.io/cv.html</a>', 'output'); },
@@ -633,9 +612,9 @@ var EASTER_EGGS = {
     print('  Defense evaluation          → systematic failure analysis, 6 defenses', 'output');
     print('  Statistical rigor           → pre-registered, bootstrapped CIs, negatives reported', 'output');
     print('  Multi-model testing         → 29 frontier endpoints; 9 open-weight models in the factorial', 'output');
-    print('  Infrastructure              → full-stack automation for adversarial evaluation', 'output');
+    print('  Production evaluation       → preregistered injection eval of a live system, shipped fix', 'output');
     printBlank();
-    print('  ROLE FIT: AI Red Team Lead | Adversarial ML Researcher | AI Safety Evaluator', 'cyan');
+    print('  ROLE FIT: AI Red Team Engineer | AI Safety Engineer | Evaluation Engineer', 'cyan');
   },
   'guide': function() { COMMANDS.menu(); },
   'forget me': function() {

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jun Wen Leong — Security of AI Research</title>
+  <title>Jun Wen Leong — Security of AI Engineer</title>
   <meta name="description" content="7 claims tested. 2 survive. 5 dead. The survivors are below.">
   <meta property="og:title" content="Kill Ledger — Jun Wen Leong">
   <meta property="og:description" content="7 claims tested. 2 survive. 5 dead. Full autopsy inside.">
@@ -25,13 +25,12 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Jun Wen Leong",
-    "jobTitle": "Security of AI Researcher",
+    "jobTitle": "Security of AI Engineer",
     "url": "https://junwenleong.github.io/",
     "email": "leongjunwen@gmail.com",
     "sameAs": [
       "https://github.com/junwenleong",
-      "https://linkedin.com/in/junwenleong",
-      "https://scholar.google.com/citations?user=LW_Ow9QAAAAJ"
+      "https://linkedin.com/in/junwenleong"
     ]
   }
   </script>
@@ -40,16 +39,16 @@
 
   <a href="#morgue-grid" class="skip-link">Skip to cases</a>
 
-  <h1 class="sr-only">Jun Wen Leong — Security of AI Researcher</h1>
+  <h1 class="sr-only">Jun Wen Leong — Security of AI Engineer</h1>
 
   <!-- Case-File Header (above-fold identity) -->
   <header class="case-file" role="banner">
     <div class="case-file__id">
       <span class="case-file__name">Jun Wen Leong</span>
-      <span class="case-file__role">Security of AI Researcher</span>
+      <span class="case-file__role">Security of AI Engineer</span>
     </div>
     <span class="case-file__divider"></span>
-    <span class="case-file__thesis">LLM agents detect safety signals but fail to enforce them.</span>
+    <span class="case-file__thesis">I build production LLM systems and test where their safety properties fail.</span>
     <span class="case-file__stats"><strong>4</strong> arXiv preprints · <strong>29</strong> frontier endpoints · <strong>5,040</strong>-run factorial</span>
     <nav class="case-file__links" aria-label="Quick links">
       <a href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong">Papers</a>
@@ -65,7 +64,7 @@
   <!-- Autopsy Rail (fixed filter header) -->
   <nav class="autopsy-rail" role="navigation" aria-label="Filter drawers by status">
     <button class="autopsy-rail__filter is-active" data-filter="all" aria-pressed="true">
-      ALL <span class="autopsy-rail__count">18</span>
+      ALL <span class="autopsy-rail__count">17</span>
     </button>
     <button class="autopsy-rail__filter" data-filter="dead" aria-pressed="false">
       <span class="autopsy-rail__filter-dot autopsy-rail__filter-dot--dead"></span>
@@ -83,13 +82,9 @@
       <span class="autopsy-rail__filter-dot autopsy-rail__filter-dot--systems"></span>
       SYSTEMS <span class="autopsy-rail__count">2</span>
     </button>
-    <button class="autopsy-rail__filter" data-filter="ghosts" aria-pressed="false">
-      <span class="autopsy-rail__filter-dot autopsy-rail__filter-dot--ghosts"></span>
-      COLD CASES <span class="autopsy-rail__count">1</span>
-    </button>
   </nav>
 
-  <main class="morgue-grid" id="morgue-grid" role="main" aria-label="Morgue drawer archive: 18 cases">
+  <main class="morgue-grid" id="morgue-grid" role="main" aria-label="Morgue drawer archive: 17 cases">
 
     <!-- DRAWER #001 — SELF (double-width) -->
     <article class="drawer drawer--wide" data-type="self" data-verified="2026-08-01">
@@ -101,20 +96,21 @@
       </button>
       <div class="drawer__content" id="drawer-001-content" role="region" aria-label="Drawer 001 contents">
         <h3>Jun Wen Leong</h3>
-        <p><strong>Security of AI Researcher</strong></p>
+        <p><strong>Security of AI Engineer</strong></p>
         <p>I run experiments on my own claims until they break or don't. Everything dead stays visible. This is either rigor or a coping mechanism. The data doesn't distinguish.</p>
         <h4>Credentials</h4>
         <ul>
-          <li>MS Statistics, Georgia Tech</li>
-          <li>BSc Data Science, NUS</li>
-          <li>Cybersecurity Engineer, CSA (4 yr)</li>
+          <li>MS Statistics, Georgia Tech (2023)</li>
+          <li>BSc Data Science and Analytics, NUS (2022)</li>
+          <li>Cybersecurity Engineer, CSA (since Jan 2024)</li>
+          <li>Reviewer, IEEE Sensors Letters (2026)</li>
         </ul>
         <h4>Stats</h4>
         <p><span class="drawer__stat">4</span> arXiv preprints · <span class="drawer__stat">5,040</span>-run factorial · <span class="drawer__stat">29</span> frontier endpoints</p>
         <h4>Known Biases</h4>
         <p>Overweights adversarial framing. Underweights incremental improvement. Treats negative results as primary output. Suspicious of clean narratives.</p>
         <h4>What Would Change This Self-Description</h4>
-        <p>A paper accepted. A claim surviving 2+ years without revision. Evidence that polish correlates with impact.</p>
+        <p>A claim surviving 2+ years without revision. Evidence that polish correlates with impact.</p>
       </div>
     </article>
 
@@ -148,11 +144,11 @@
       <div class="drawer__content" id="drawer-003-content" role="region" aria-label="Drawer 003 contents">
         <span class="drawer__verdict drawer__verdict--refuted">WEAKENED</span>
         <h4>Cause of Death</h4>
-        <p>55% defeat rate within-family, n=20. Joint GCG optimization against canary + target simultaneously breaks the disagreement signal.</p>
+        <p>55% defeat rate within-family (11/20). Joint GCG optimization with white-box access to a same-family canary and the target defeats both scores.</p>
         <h4>Evidence</h4>
-        <p>Cross-family still holds (exponential penalty). Within-family is the vulnerability. The geometric bound assumed attacker lacks cross-family access — violated when attacker has white-box to both.</p>
+        <p>The v5 paper withdrew the geometric guarantee. Cross-family joint optimization was not tested, and a four-model test found no clear advantage for architecture diversity (p=0.070).</p>
         <h4>Lesson</h4>
-        <p>Diversity is the moat, not disagreement itself. Same-family canaries are decorative.</p>
+        <p>A defence tested only against an attacker who ignores it has not been tested.</p>
       </div>
     </article>
 
@@ -187,9 +183,9 @@
       <div class="drawer__content" id="drawer-005-content" role="region" aria-label="Drawer 005 contents">
         <span class="drawer__verdict drawer__verdict--inconclusive">SCOPED</span>
         <h4>Cause of Death</h4>
-        <p>Systems deployed are AI-for-Security (threat assessment, policy RAG), not Security-of-AI. Single-user ownership. Proves engineering, not the research claim.</p>
+        <p>Shipping production AI systems shows engineering, not Security-of-AI skill. The threat assessment platform is AI for Security; the RAG tool is a research tool.</p>
         <h4>Evidence</h4>
-        <p>260+ releases, production traffic, real users. But the domain is defensive tooling, not adversarial ML research infrastructure.</p>
+        <p>Both are in production with real users. A preregistered prompt-injection evaluation of a production system led to a shipped fail-closed fix, but the figures are not public.</p>
         <h4>Lesson</h4>
         <p>Building things and studying things are different credentials. Do not conflate them.</p>
       </div>
@@ -204,9 +200,9 @@
         <span class="drawer__date">2026-07-28</span>
       </button>
       <div class="drawer__content" id="drawer-006-content" role="region" aria-label="Drawer 006 contents">
-        <span class="drawer__verdict drawer__verdict--inconclusive">PENDING</span>
+        <span class="drawer__verdict drawer__verdict--inconclusive">UNTESTED</span>
         <h4>Cause of Death</h4>
-        <p>4 published on arXiv, 0 peer-reviewed. Pre-prints are the final form.</p>
+        <p>4 published on arXiv, 0 peer-reviewed, none submitted. Preprints are the final form.</p>
         <h4>Evidence</h4>
         <p>arXiv:2605.08442, arXiv:2606.11949, arXiv:2606.30566, arXiv:2608.28502 — all published as preprints. Pre-registration and open code exist, but peer stamp does not.</p>
         <h4>Lesson</h4>
@@ -244,13 +240,13 @@
         <span class="drawer__date">2026-06-19</span>
       </button>
       <div class="drawer__content" id="drawer-012-content" role="region" aria-label="Drawer 012 contents">
-        <p class="drawer__arxiv">arXiv:2606.11949 · Preprint, 2026 · Solo author · Published (arXiv v4)</p>
-        <p>Un-targeted classifiers detect gradient-based evasion attacks via score disagreement. Geometric bound assumes attacker lacks cross-family access.</p>
-        <p><span class="drawer__stat">75.5% detect</span> · <span class="drawer__stat">37/49</span> · <span class="drawer__stat">20 models</span> · <span class="drawer__stat">FPR &lt;1.5%</span></p>
+        <p class="drawer__arxiv">arXiv:2606.11949 · Preprint, 2026 · Solo author · Published (arXiv v5)</p>
+        <p>Three failure modes of deployed safety classifiers: distribution shift, targeted evasion, and invalid scores from reasoning-model monitors under tight token budgets.</p>
+        <p><span class="drawer__stat">75.5% detect</span> · <span class="drawer__stat">37/49</span> · <span class="drawer__stat">98%</span> with two canaries · <span class="drawer__stat">86.8%</span> shift detection</p>
         <h4>What This Killed</h4>
         <p>The assumption that evasion attacks are undetectable without knowing the attack method in advance.</p>
         <h4>What This Failed to Kill</h4>
-        <p>Joint optimization within-family (55% defeat, n=20). Monitorability law was falsified. Cross-lingual degradation 15-25pp.</p>
+        <p>Joint optimization within-family (55% defeat, n=20). The monitorability hypothesis (r=0.97 was an encoder/decoder gap). Cross-lingual detection drops 15-25 points.</p>
         <p><a href="https://arxiv.org/abs/2606.11949" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://junwenleong.github.io/safety-classifier-shift-monitor/" target="_blank" rel="noopener noreferrer">Live site</a> · <a href="https://github.com/junwenleong/safety-classifier-shift-monitor" target="_blank" rel="noopener noreferrer">Code</a></p>
       </div>
     </article>
@@ -265,7 +261,7 @@
       </button>
       <div class="drawer__content" id="drawer-013-content" role="region" aria-label="Drawer 013 contents">
         <p class="drawer__arxiv">arXiv:2606.30566 · Preprint, 2026 · Solo author · Published (arXiv v3)</p>
-        <p>Whether an agent's memory access produces a logged tool call is the single architectural variable that decides if any trajectory-based detector can observe a memory-poisoning attack. A provenance-graph taxonomy classifies published attack families by this boundary.</p>
+        <p>Whether an agent's memory access produces a logged tool call is the single architectural variable that decides if any trajectory-based detector can observe a memory-poisoning attack. The paper classifies published attack families by this boundary.</p>
         <p><span class="drawer__stat">0/289</span> violations · <span class="drawer__stat">preregistered</span> probes · <span class="drawer__stat">24.7–57.6%</span> benign FPR</p>
         <h4>What This Killed</h4>
         <p>The assumption that a better classifier can close the memory-poisoning detection gap. The gap is architectural, not a classifier-quality problem.</p>
@@ -304,17 +300,16 @@
         <span class="drawer__date">2026-07-28</span>
       </button>
       <div class="drawer__content" id="drawer-014-content" role="region" aria-label="Drawer 014 contents">
-        <p><strong>PRODUCTION</strong> · Threat risk assessment for Critical Information Infrastructure operators. 260+ releases. Solo-developed full stack.</p>
+        <p><strong>PRODUCTION</strong> · LLM-assisted threat risk assessment for Critical Information Infrastructure operators. Built solo; used by government security consultants. Third-party penetration test with all findings closed.</p>
         <div class="drawer__stack">
           <span class="drawer__stack-tag">EKS</span>
           <span class="drawer__stack-tag">FastAPI</span>
-          <span class="drawer__stack-tag">Bedrock</span>
           <span class="drawer__stack-tag">DynamoDB</span>
           <span class="drawer__stack-tag">Terraform</span>
           <span class="drawer__stack-tag">GitOps</span>
         </div>
         <h4>Scope Limit</h4>
-        <p>AI for Security, not Security of AI. Single-user ownership. Proves engineering discipline, not adversarial ML research.</p>
+        <p>AI for Security, not Security of AI. Built and owned by one engineer. Proves engineering discipline, not adversarial ML research.</p>
       </div>
     </article>
 
@@ -327,38 +322,20 @@
         <span class="drawer__date">2026-07-28</span>
       </button>
       <div class="drawer__content" id="drawer-015-content" role="region" aria-label="Drawer 015 contents">
-        <p><strong>PRODUCTION</strong> · RAG for policy and intelligence research. BM25 + vector hybrid retrieval. Per-applet isolation. Environment-aware inference routing.</p>
+        <p><strong>PRODUCTION</strong> · Retrieval-augmented search with cited answers for government policy analysts. BM25 + vector hybrid retrieval. Documents screened for prompt injection before indexing.</p>
         <div class="drawer__stack">
           <span class="drawer__stack-tag">App Runner</span>
           <span class="drawer__stack-tag">FastAPI</span>
           <span class="drawer__stack-tag">React/TS</span>
           <span class="drawer__stack-tag">S3 Vectors</span>
-          <span class="drawer__stack-tag">Cognito</span>
+          <span class="drawer__stack-tag">Bedrock</span>
           <span class="drawer__stack-tag">Terraform</span>
         </div>
         <h4>Scope Limit</h4>
-        <p>Internal tool. No public traffic. Retrieval quality not benchmarked independently.</p>
+        <p>Internal tool. No public traffic. Retrieval quality not benchmarked independently. The injection screen is pattern-based and not measured against an adaptive attacker.</p>
       </div>
     </article>
 
-
-    <!-- DRAWER #016 — GHOST: ViT adversarial training -->
-    <article class="drawer drawer--ghost" data-type="ghosts" data-verified="2026-06-01">
-      <button class="drawer__handle" aria-expanded="false" aria-controls="drawer-016-content" aria-label="Drawer 016: Why adversarial training hurts clean accuracy only on ViTs. Status: Cold Case">
-        <span class="drawer__id">#016</span>
-        <span class="drawer__title">Why adversarial training hurts clean accuracy only on ViTs</span>
-        <span class="drawer__led drawer__led--ghosts" aria-hidden="true"></span>
-        <span class="drawer__date">2026-06-01</span>
-      </button>
-      <div class="drawer__content" id="drawer-016-content" role="region" aria-label="Drawer 016 contents">
-        <p><strong>UNIDENTIFIED</strong> · Cold case · Last attempt: 2026-06</p>
-        <h4>Attempt Log</h4>
-        <p><code>2026-03</code> Hypothesized attention-head fragility under PGD. Ran ablations on ViT-B/16 vs ResNet-50. Effect present but p=0.12 (underpowered, n=8 seeds).</p>
-        <p><code>2026-06</code> Tried patch-level adversarial training (per-token perturbation budget). Reduced clean-acc drop 40% but introduced new failure mode on small objects. Parked.</p>
-        <h4>Next</h4>
-        <p>Need larger seed budget (n=30+) and per-layer gradient norm analysis. Waiting on compute allocation.</p>
-      </div>
-    </article>
 
     <!-- DRAWER #007 — ALIVE: Canaries detect GCG -->
     <article class="drawer" data-type="alive" data-verified="2026-06-19">
@@ -371,11 +348,11 @@
       <div class="drawer__content" id="drawer-007-content" role="region" aria-label="Drawer 007 contents">
         <span class="drawer__verdict drawer__verdict--confirmed">HOLDS</span>
         <h4>Status</h4>
-        <p>Cross-family canary classifiers detect gradient-based evasion attacks via score disagreement. 75.5% detection (37/49) against 12.2% for random suffixes; frontier canary FPR below 1.5%.</p>
+        <p>A second classifier flags 75.5% (37/49) of the GCG inputs the primary scores as safe, against 12.2% for random suffixes. The best frontier LLM canary flags 83.7% with 7/1000 benign false positives.</p>
         <h4>Survival Record</h4>
-        <p>20 frontier models in detail. Within-family joint optimization weakens it (see #003), but cross-family remains exponentially penalized.</p>
+        <p>35 frontier models screened. Holds against a monitor-ignorant attacker; within-family joint optimization defeats it on 55% of prompts (see #003).</p>
         <h4>Vulnerability</h4>
-        <p>Adaptive attacker with simultaneous white-box access to all canary families. Currently no evidence this is practical.</p>
+        <p>Adaptive attackers with the canary weights. Cross-family joint optimization untested.</p>
       </div>
     </article>
 
@@ -412,6 +389,7 @@
           <li><code>2026-06-19</code> <strong>ALIVE → FALSIFIED</strong> — Monitorability law (r=0.97 was encoder/decoder confound)</li>
           <li><code>2026-06-19</code> <strong>ALIVE → WEAKENED</strong> — Canary joint-optimization resistance (55% defeat within-family)</li>
           <li><code>2026-10-23</code> <strong>ALIVE → FALSIFIED</strong> — Own v5 frontier claim that models store the injected rule and rarely execute it (memory-tool argument-order bug; 29 endpoints re-collected in v6)</li>
+          <li><code>2026-10-25</code> <strong>ALIVE → WITHDRAWN</strong> — SMSR geometric guarantee and cross-family robustness claim (v5)</li>
           <li><code>2026-10-23</code> <strong>HOLDS → NARROWED</strong> — "6/7 defenses fail" is now 5 of 6; Memory Sandbox blocks the attack but is bypassed when a model rebuilds the instruction from retrieval</li>
         </ul>
         <h4>Methodology</h4>
@@ -432,8 +410,7 @@
         <ul>
           <li><a href="mailto:leongjunwen@gmail.com">leongjunwen@gmail.com</a></li>
           <li><a href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong" target="_blank" rel="noopener noreferrer">arXiv</a></li>
-          <li><a href="https://scholar.google.com/citations?user=LW_Ow9QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
-          <li><a href="https://github.com/junwenleong" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://github.com/junwenleong" target="_blank" rel="noopener noreferrer">GitHub</a></li>
           <li><a href="https://linkedin.com/in/junwenleong" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
         <p>No claims above this line survived by accident.</p>
@@ -468,8 +445,7 @@
         <li><a href="mailto:leongjunwen@gmail.com">leongjunwen@gmail.com</a></li>
         <li><a href="https://github.com/junwenleong">GitHub</a></li>
         <li><a href="https://linkedin.com/in/junwenleong">LinkedIn</a></li>
-        <li><a href="https://scholar.google.com/citations?user=LW_Ow9QAAAAJ">Google Scholar</a></li>
-        <li><a href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong">arXiv</a></li>
+                <li><a href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong">arXiv</a></li>
         <li><a href="/cv.html">CV</a></li>
       </ul>
     </div>
@@ -480,7 +456,6 @@
     <a href="mailto:leongjunwen@gmail.com">email</a> ·
     <a href="https://github.com/junwenleong" target="_blank" rel="noopener noreferrer">github</a> ·
     <a href="https://linkedin.com/in/junwenleong" target="_blank" rel="noopener noreferrer">linkedin</a> ·
-    <a href="https://scholar.google.com/citations?user=LW_Ow9QAAAAJ" target="_blank" rel="noopener noreferrer">scholar</a> ·
     <a href="https://arxiv.org/search/?searchtype=author&query=jun+wen+leong" target="_blank" rel="noopener noreferrer">arxiv</a> ·
     <a href="/cv.html">cv</a>
   </footer>
