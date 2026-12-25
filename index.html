@@ -45,17 +45,13 @@
 
     <section class="site__section">
       <h2 class="site__section-title">What I built</h2>
-      <p class="site__section-bridge">Two production AI systems, built solo for government users.</p>
+      <p class="site__section-bridge">A production AI system, built solo for government users.</p>
 
       <article class="system">
         <h3 class="system__title">Threat Risk Assessment Platform</h3>
         <p class="system__detail">LLM-assisted threat risk assessment for critical infrastructure operators. In production and used by government security consultants. Third-party penetration test with all findings closed.</p>
       </article>
 
-      <article class="system">
-        <h3 class="system__title">Policy Research RAG</h3>
-        <p class="system__detail">Retrieval-augmented search with cited answers for government policy analysts, with prompt-injection screening at ingestion. In production.</p>
-      </article>
     </section>
 
     <section class="site__section">
@@ -70,19 +66,19 @@
 
     <section class="site__section">
       <h2 class="site__section-title">Public work</h2>
-      <p class="site__section-bridge">The same method on public models and agents: four solo-author arXiv preprints, each with code.</p>
+      <p class="site__section-bridge">The same method on public models and agents: four solo-author arXiv preprints, with code for three.</p>
 
       <article class="paper">
         <a href="https://arxiv.org/abs/2605.08442" class="paper__link">arXiv:2605.08442 &middot; v6</a>
         <h3 class="paper__title">Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defences in Stateful LLM Agents</h3>
-        <p class="paper__detail">Five of six defences fail against a delayed-trigger memory-poisoning attack (<span class="finding">88.6%</span> baseline attack success, 5,040-run factorial). Removing the recall tool blocks it, but models that rebuild the instruction from retrieval get around that.</p>
+        <p class="paper__detail">Five of six defences fail against a delayed-trigger memory-poisoning attack (<span class="finding">88.6%</span> baseline attack success across nine open-weight models chosen because they act on the stored rule; 5,040-run factorial). Removing the recall tool blocks it, but models that rebuild the instruction from retrieval get around that.</p>
         <p class="paper__links"><a href="https://junwenleong.github.io/stateful-agent-security-eval/">project page</a> &middot; <a href="https://github.com/junwenleong/stateful-agent-security-eval">code</a></p>
       </article>
 
       <article class="paper">
         <a href="https://arxiv.org/abs/2606.11949" class="paper__link">arXiv:2606.11949 &middot; v5</a>
         <h3 class="paper__title">Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers</h3>
-        <p class="paper__detail">A second classifier flags <span class="finding">75.5%</span> (37/49) of the GCG inputs that evade the primary safety classifier, 98% (48/49) for the best pair. Reasoning-model monitors return no valid score under tight token budgets.</p>
+        <p class="paper__detail">A second classifier flags <span class="finding">75.5%</span> (37/49) of the GCG inputs that evade the primary safety classifier, against 12.2% for random suffixes of the same length. Reasoning-model monitors return no valid score under tight token budgets.</p>
         <p class="paper__links"><a href="https://junwenleong.github.io/safety-classifier-shift-monitor/">project page</a> &middot; <a href="https://github.com/junwenleong/safety-classifier-shift-monitor">code</a></p>
       </article>
 

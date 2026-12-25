@@ -4,6 +4,6 @@
   <text x="80" y="310" font-family="system-ui, sans-serif" font-size="34" fill="#E8E6E1">I build production LLM systems</text>
   <text x="80" y="356" font-family="system-ui, sans-serif" font-size="34" fill="#35C9C0">and measure where their defences fail.</text>
   <line x1="80" y1="420" x2="1120" y2="420" stroke="#1C2030" stroke-width="1"/>
-  <text x="80" y="480" font-family="monospace" font-size="18" fill="#9CA3AF">Two production government AI systems | preregistered injection evaluation</text>
-  <text x="80" y="520" font-family="monospace" font-size="18" fill="#5C6370">4 arXiv preprints, with code and public corrections</text>
+  <text x="80" y="480" font-family="monospace" font-size="18" fill="#9CA3AF">A production government AI system | preregistered injection evaluation</text>
+  <text x="80" y="520" font-family="monospace" font-size="18" fill="#5C6370">4 arXiv preprints, code for 3, public corrections</text>
 </svg>
