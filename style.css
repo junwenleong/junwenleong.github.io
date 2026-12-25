@@ -230,25 +230,6 @@ a:focus-visible {
   color: var(--text-dim);
 }
 
-/* Corrections */
-.corrections {
-  list-style: none;
-}
-
-.corrections li {
-  font-size: 0.82rem;
-  color: var(--text);
-  line-height: 1.55;
-  margin-bottom: 10px;
-}
-
-.corrections strong {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--text-bright);
-}
-
 /* Footer */
 .site__footer {
   border-top: 1px solid var(--border);

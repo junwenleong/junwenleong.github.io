@@ -41,6 +41,7 @@
       <p class="site__role">Cybersecurity Engineer, Cyber Security Agency of Singapore &middot; MS Statistics, Georgia Tech</p>
       <p class="site__thesis">I build production LLM systems and measure where their defences fail.</p>
       <p class="site__method">Preregistered evaluations, confidence intervals, and public corrections when a result does not hold, including my own.</p>
+      <p class="site__method">Before CSA: MS Statistics at Georgia Tech; internships at Intel (Arizona) and Alpha Ori (California).</p>
     </header>
 
     <section class="site__section">
@@ -78,32 +79,27 @@
       <article class="paper">
         <a href="https://arxiv.org/abs/2606.11949" class="paper__link">arXiv:2606.11949 &middot; v5</a>
         <h3 class="paper__title">Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers</h3>
-        <p class="paper__detail">A second classifier flags <span class="finding">75.5%</span> (37/49) of the GCG inputs that evade the primary safety classifier, against 12.2% for random suffixes of the same length. Reasoning-model monitors return no valid score under tight token budgets.</p>
+        <p class="paper__detail">Monitoring deployed safety classifiers for drift and evasion.</p>
         <p class="paper__links"><a href="https://junwenleong.github.io/safety-classifier-shift-monitor/">project page</a> &middot; <a href="https://github.com/junwenleong/safety-classifier-shift-monitor">code</a></p>
       </article>
 
       <article class="paper">
         <a href="https://arxiv.org/abs/2606.30566" class="paper__link">arXiv:2606.30566 &middot; v3</a>
         <h3 class="paper__title">Retrieval Observability Bounds on Provenance Detection for Agent Memory Poisoning: Measured Coverage and a Falsified Standalone Detector</h3>
-        <p class="paper__detail">A logged retrieval preceded every successful exfiltration (<span class="finding">0/289</span> without one), so whether memory access is logged decides what a trajectory monitor can see. My own detector failed as a standalone tool in its preregistered benign study (24.7&ndash;57.6% false positives).</p>
+        <p class="paper__detail">What a trajectory monitor can see; my own detector failed its preregistered benign test.</p>
         <p class="paper__links"><a href="https://github.com/junwenleong/forensic-trajectory-signatures">code &amp; artefact</a></p>
       </article>
 
       <article class="paper">
         <a href="https://arxiv.org/abs/2608.28502" class="paper__link">arXiv:2608.28502 &middot; v2</a>
         <h3 class="paper__title">Instruction Self-Arbitration Is Not a Trust Boundary: Configuration-Dependent Tool Calls and External Enforcement in LLM Agents</h3>
-        <p class="paper__detail">Trust labels inside a shared context are not an enforceable boundary: the measured execution rate runs from 1.21% to 20.2% depending on the scoring rule. An external signed-capability gate rejected every invalid record in a sandbox test.</p>
+        <p class="paper__detail">Trust labels in the prompt are not a security boundary.</p>
       </article>
     </section>
 
     <section class="site__section">
       <h2 class="site__section-title">What I corrected</h2>
-      <ul class="corrections">
-        <li><strong>IED v6:</strong> a memory-tool bug had corrupted the v5 frontier results. I re-collected all 29 endpoints and withdrew the claim that frontier models store the injected rule but rarely act on it.</li>
-        <li><strong>SMSR v5:</strong> fixed two detector-code defects and regenerated all 800 factorial cells; withdrew the claimed advantage of the scan martingale over KS and the confidence-gating claim.</li>
-        <li><strong>FTS v3:</strong> reversed the v2 claim that the trajectory signature is a deployable detector, after its own benign study.</li>
-        <li><strong>RWE v2:</strong> the v1 keyword &ldquo;detection&rdquo; flag mostly matched negated phrases, so v2 withdraws the reading that models detect forged authority and act anyway.</li>
-      </ul>
+      <p class="site__section-bridge">Each paper&rsquo;s later versions list their corrections. The main one: IED v6. A memory-tool bug had corrupted the v5 frontier results; I re-collected all 29 endpoints and withdrew the claim that frontier models store the injected rule but rarely act on it.</p>
     </section>
 
     <footer class="site__footer">
