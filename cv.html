@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV: Jun Wen Leong</title>
-  <meta name="description" content="CV of Jun Wen Leong, Security of AI Engineer.">
+  <meta name="description" content="CV of Jun Wen Leong. I build production LLM systems and measure where their defences fail.">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -120,11 +120,11 @@
   </style>
 </head>
 <body>
-  <a href="index.html" class="back-link">&larr; Back</a>
+  <a href="/" class="back-link">&larr; Back</a>
 
   <header class="header">
     <h1>Jun Wen Leong</h1>
-    <p class="title">Security of AI Engineer</p>
+    <p class="title">Cybersecurity Engineer &middot; I build production LLM systems and measure where their defences fail</p>
     <p class="links">
       <a href="mailto:leongjunwen@gmail.com">leongjunwen@gmail.com</a>
       <a href="https://github.com/junwenleong">GitHub</a>
@@ -135,7 +135,19 @@
 
   <section class="section">
     <h2>Focus</h2>
-    <p>Building production LLM systems and evaluating their defences: agent memory, safety classifiers, trajectory monitors, instruction arbitration. Pre-registered designs, negative results reported.</p>
+    <p>Building production LLM systems and evaluating their defences. Preregistered designs, confidence intervals, negative results and corrections reported.</p>
+  </section>
+
+  <section class="section">
+    <h2>Experience</h2>
+    <ul>
+      <li>
+        <strong>Cybersecurity Engineer</strong>, Cyber Security Agency of Singapore, Jan 2024 to present
+        <div class="sub">Threat Risk Assessment Platform: LLM-assisted threat risk assessment for critical infrastructure operators. Built solo; in production and used by government security consultants; third-party penetration test with all findings closed.</div>
+        <div class="sub">Policy Research RAG: retrieval-augmented search with cited answers for government policy analysts, with prompt-injection screening at ingestion. Built solo; in production.</div>
+        <div class="sub">Led a preregistered adversarial evaluation of prompt-injection defences on a production AI system at a government agency (details not shareable); shipped a fail-closed fix and measured it post-release.</div>
+      </li>
+    </ul>
   </section>
 
   <section class="section">
@@ -155,24 +167,12 @@
         Retrieval Observability Bounds on Provenance Detection for Agent Memory Poisoning: Measured Coverage and a Falsified Standalone Detector (0 violations in 289 successes; standalone detector falsified)
         <div class="sub">arXiv preprint, 2026</div>
         <a class="paper-link" href="https://arxiv.org/abs/2606.30566">arXiv:2606.30566</a>
-        <a class="paper-link" href="https://github.com/junwenleong/forensic-trajectory-signatures">Artifact</a>
+        <a class="paper-link" href="https://github.com/junwenleong/forensic-trajectory-signatures">Artefact</a>
       </li>
       <li>
         Instruction Self-Arbitration Is Not a Trust Boundary: Configuration-Dependent Tool Calls and External Enforcement in LLM Agents (29 endpoints, 14,294 diverse-prompt trials, sandbox test of external enforcement; v2)
         <div class="sub">arXiv preprint, 2026</div>
         <a class="paper-link" href="https://arxiv.org/abs/2608.28502">arXiv:2608.28502</a>
-      </li>
-    </ul>
-  </section>
-
-  <section class="section">
-    <h2>Experience</h2>
-    <ul>
-      <li>
-        <strong>Cybersecurity Engineer</strong>, Cyber Security Agency of Singapore, Jan 2024 to present
-        <div class="sub">Threat Risk Assessment Platform: LLM-assisted threat risk assessment for critical infrastructure operators. Built solo; in production and used by government security consultants; third-party penetration test with all findings closed. EKS, FastAPI, React/TypeScript, DynamoDB, Terraform.</div>
-        <div class="sub">Policy Research RAG: retrieval-augmented search with cited answers for government policy analysts, with prompt-injection screening at ingestion. Built solo; in production. App Runner, Bedrock, S3 Vectors, FastAPI, React/TypeScript.</div>
-        <div class="sub">Led a preregistered adversarial evaluation of prompt-injection defences on a production AI system at a government agency (details not shareable); shipped a fail-closed fix and measured it post-release.</div>
       </li>
     </ul>
   </section>

@@ -1,10 +1,9 @@
 <svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
   <rect width="1200" height="630" fill="#0A0C10"/>
-  <text x="80" y="200" font-family="monospace" font-size="18" fill="#35C9C0" letter-spacing="2">SECURITY OF AI ENGINEER</text>
-  <text x="80" y="270" font-family="system-ui, sans-serif" font-size="56" fill="#E8E6E1" font-weight="700">Jun Wen Leong</text>
-  <text x="80" y="340" font-family="system-ui, sans-serif" font-size="24" fill="#9CA3AF">Production LLM systems. Adversarial evaluation.</text>
-  <text x="80" y="420" font-family="monospace" font-size="20" fill="#FF4D2E">5/6 defenses fail under compliance-framed load.</text>
-  <text x="80" y="460" font-family="monospace" font-size="20" fill="#35C9C0">Only Memory Sandbox blocks it, and models can route around it.</text>
-  <text x="80" y="540" font-family="monospace" font-size="16" fill="#5C6370">4 arXiv preprints | 5,040-run factorial | 29 frontier endpoints</text>
-  <line x1="80" y1="380" x2="1120" y2="380" stroke="#1C2030" stroke-width="1"/>
+  <text x="80" y="230" font-family="system-ui, sans-serif" font-size="56" fill="#E8E6E1" font-weight="700">Jun Wen Leong</text>
+  <text x="80" y="310" font-family="system-ui, sans-serif" font-size="34" fill="#E8E6E1">I build production LLM systems</text>
+  <text x="80" y="356" font-family="system-ui, sans-serif" font-size="34" fill="#35C9C0">and measure where their defences fail.</text>
+  <line x1="80" y1="420" x2="1120" y2="420" stroke="#1C2030" stroke-width="1"/>
+  <text x="80" y="480" font-family="monospace" font-size="18" fill="#9CA3AF">Two production government AI systems | preregistered injection evaluation</text>
+  <text x="80" y="520" font-family="monospace" font-size="18" fill="#5C6370">4 arXiv preprints, with code and public corrections</text>
 </svg>

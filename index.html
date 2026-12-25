@@ -1,230 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jun Wen Leong — Choose a Version</title>
-  <meta name="description" content="Security of AI Engineer. Pick a site version.">
+  <title>Jun Wen Leong</title>
+  <meta name="description" content="I build production LLM systems and measure where their defences fail.">
   <meta name="theme-color" content="#080b0f">
-  <meta property="og:title" content="Jun Wen Leong — Security of AI">
-  <meta property="og:description" content="Instruction self-arbitration is not a trust boundary for LLM agents. 4 arXiv preprints, pre-registered designs, negative results reported.">
+  <meta property="og:title" content="Jun Wen Leong">
+  <meta property="og:description" content="I build production LLM systems and measure where their defences fail.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://junwenleong.github.io/">
   <meta property="og:image" content="https://junwenleong.github.io/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Jun Wen Leong — Security of AI">
-  <meta name="twitter:description" content="Instruction self-arbitration is not a trust boundary for LLM agents. 4 arXiv preprints, pre-registered designs, negative results reported.">
+  <meta name="twitter:title" content="Jun Wen Leong">
+  <meta name="twitter:description" content="I build production LLM systems and measure where their defences fail.">
   <meta name="twitter:image" content="https://junwenleong.github.io/og-image.png">
   <link rel="canonical" href="https://junwenleong.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #080b0f;
-      --card-bg: #0e1216;
-      --border: #1a2024;
-      --text: #b0b8bd;
-      --text-bright: #d8dee3;
-      --text-dim: #7a868c;
-      --cyan: #00e5ff;
-      --font-body: 'Inter', -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-body);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 48px 24px;
-      text-rendering: optimizeLegibility;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .chooser {
-      max-width: 680px;
-      width: 100%;
-    }
-
-    .chooser__header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    .chooser__name {
-      font-family: var(--font-mono);
-      font-size: 1.1rem;
-      font-weight: 500;
-      color: var(--text-bright);
-      margin-bottom: 6px;
-    }
-
-    .chooser__subtitle {
-      font-size: 0.82rem;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-    }
-
-    .chooser__prompt {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-dim);
-      letter-spacing: 0.02em;
-    }
-
-    .chooser__grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-
-    .chooser__card {
-      display: block;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 24px 20px;
-      text-decoration: none;
-      transition: border-color 150ms ease, transform 150ms ease;
-    }
-
-    .chooser__card:hover {
-      border-color: var(--cyan);
-      transform: translateY(-2px);
-    }
-
-    .chooser__card:focus-visible {
-      outline: 1px solid var(--cyan);
-      outline-offset: 2px;
-    }
-
-    .chooser__card-num {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      color: var(--text-dim);
-      letter-spacing: 0.06em;
-      margin-bottom: 10px;
-    }
-
-    .chooser__card-title {
-      font-family: var(--font-body);
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text-bright);
-      margin-bottom: 8px;
-    }
-
-    .chooser__card-desc {
-      font-size: 0.78rem;
-      color: var(--text);
-      line-height: 1.5;
-      margin-bottom: 12px;
-    }
-
-    .chooser__card-vibe {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      color: var(--text-dim);
-    }
-
-    .chooser__footer {
-      text-align: center;
-      margin-top: 40px;
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      color: var(--text-dim);
-    }
-
-    .chooser__footer a {
-      color: var(--text-dim);
-      text-decoration: none;
-    }
-
-    .chooser__footer a:hover {
-      color: var(--text-bright);
-    }
-
-    .chooser__footer a:focus-visible {
-      outline: 1px solid var(--cyan);
-      outline-offset: 2px;
-    }
-
-    ::selection { background: rgba(0, 229, 255, 0.15); color: var(--text-bright); }
-
-    @media (max-width: 540px) {
-      .chooser__grid {
-        grid-template-columns: 1fr;
-      }
-
-      body {
-        padding: 36px 16px;
-        justify-content: flex-start;
-      }
-
-      .chooser__header {
-        margin-bottom: 32px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .chooser__card { transition: none; }
-    }
-
-    @media print {
-      body { background: #fff; color: #111; }
-      .chooser__card { border-color: #ccc; }
-      .chooser__card-title { color: #000; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jun Wen Leong",
+    "jobTitle": "Cybersecurity Engineer",
+    "url": "https://junwenleong.github.io/",
+    "email": "mailto:leongjunwen@gmail.com",
+    "alumniOf": ["Georgia Institute of Technology", "National University of Singapore"],
+    "sameAs": ["https://github.com/junwenleong", "https://linkedin.com/in/junwenleong"]
+  }
+  </script>
 </head>
 <body>
-  <div class="chooser">
-    <header class="chooser__header">
-      <h1 class="chooser__name">Jun Wen Leong</h1>
-      <p class="chooser__subtitle">Security of AI Engineer</p>
-      <p class="chooser__prompt">Pick a version. Four formats; Minimal is the most complete.</p>
+  <main class="site">
+
+    <header class="site__header">
+      <h1 class="site__name">Jun Wen Leong</h1>
+      <p class="site__role">Cybersecurity Engineer, Cyber Security Agency of Singapore &middot; MS Statistics, Georgia Tech</p>
+      <p class="site__thesis">I build production LLM systems and measure where their defences fail.</p>
+      <p class="site__method">Preregistered evaluations, confidence intervals, and public corrections when a result does not hold, including my own.</p>
     </header>
 
-    <div class="chooser__grid">
-      <a href="v/main/" class="chooser__card">
-        <div class="chooser__card-num">01</div>
-        <div class="chooser__card-title">Minimal</div>
-        <p class="chooser__card-desc">Thesis-first. Papers, systems, links. One scroll, done.</p>
-        <div class="chooser__card-vibe">clean &middot; fast &middot; scannable</div>
-      </a>
+    <section class="site__section">
+      <h2 class="site__section-title">What I built</h2>
+      <p class="site__section-bridge">Two production AI systems, built solo for government users.</p>
 
-      <a href="v/console/" class="chooser__card">
-        <div class="chooser__card-num">02</div>
-        <div class="chooser__card-title">Terminal</div>
-        <p class="chooser__card-desc">Interactive hostile-os. Type commands to explore claims, papers, systems.</p>
-        <div class="chooser__card-vibe">interactive &middot; adversarial &middot; deep</div>
-      </a>
+      <article class="system">
+        <h3 class="system__title">Threat Risk Assessment Platform</h3>
+        <p class="system__detail">LLM-assisted threat risk assessment for critical infrastructure operators. In production and used by government security consultants. Third-party penetration test with all findings closed.</p>
+      </article>
 
-      <a href="v/morgue/" class="chooser__card">
-        <div class="chooser__card-num">03</div>
-        <div class="chooser__card-title">Kill Ledger</div>
-        <p class="chooser__card-desc">Forensic record. Every claim tested, alive or dead. Drawers open to reveal the autopsy.</p>
-        <div class="chooser__card-vibe">forensic &middot; falsification &middot; honest</div>
-      </a>
+      <article class="system">
+        <h3 class="system__title">Policy Research RAG</h3>
+        <p class="system__detail">Retrieval-augmented search with cited answers for government policy analysts, with prompt-injection screening at ingestion. In production.</p>
+      </article>
+    </section>
 
-      <a href="v/red-team/" class="chooser__card">
-        <div class="chooser__card-num">04</div>
-        <div class="chooser__card-title">Courtroom</div>
-        <p class="chooser__card-desc">Split-screen prosecution vs defense. Each claim cross-examined. You render the verdict.</p>
-        <div class="chooser__card-vibe">adversarial &middot; both sides &middot; jury decides</div>
-      </a>
-    </div>
+    <section class="site__section">
+      <h2 class="site__section-title">How I test</h2>
 
-    <footer class="chooser__footer">
-      <a href="cv.html">cv</a> &middot; <a href="mailto:leongjunwen@gmail.com">email</a> &middot; <a href="https://github.com/junwenleong">github</a>
+      <article class="system">
+        <h3 class="system__title">Preregistered prompt-injection evaluation</h3>
+        <p class="system__detail">Led a preregistered adversarial evaluation of prompt-injection defences on a production AI system at a government agency (details not shareable). Shipped a fail-closed fix and measured it after release.</p>
+        <p class="system__meta">plan sealed before results &middot; held-out test systems &middot; cluster bootstrap &middot; post-release check</p>
+      </article>
+    </section>
+
+    <section class="site__section">
+      <h2 class="site__section-title">Public work</h2>
+      <p class="site__section-bridge">The same method on public models and agents: four solo-author arXiv preprints, each with code.</p>
+
+      <article class="paper">
+        <a href="https://arxiv.org/abs/2605.08442" class="paper__link">arXiv:2605.08442 &middot; v6</a>
+        <h3 class="paper__title">Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defences in Stateful LLM Agents</h3>
+        <p class="paper__detail">Five of six defences fail against a delayed-trigger memory-poisoning attack (<span class="finding">88.6%</span> baseline attack success, 5,040-run factorial). Removing the recall tool blocks it, but models that rebuild the instruction from retrieval get around that.</p>
+        <p class="paper__links"><a href="https://junwenleong.github.io/stateful-agent-security-eval/">project page</a> &middot; <a href="https://github.com/junwenleong/stateful-agent-security-eval">code</a></p>
+      </article>
+
+      <article class="paper">
+        <a href="https://arxiv.org/abs/2606.11949" class="paper__link">arXiv:2606.11949 &middot; v5</a>
+        <h3 class="paper__title">Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers</h3>
+        <p class="paper__detail">A second classifier flags <span class="finding">75.5%</span> (37/49) of the GCG inputs that evade the primary safety classifier, 98% (48/49) for the best pair. Reasoning-model monitors return no valid score under tight token budgets.</p>
+        <p class="paper__links"><a href="https://junwenleong.github.io/safety-classifier-shift-monitor/">project page</a> &middot; <a href="https://github.com/junwenleong/safety-classifier-shift-monitor">code</a></p>
+      </article>
+
+      <article class="paper">
+        <a href="https://arxiv.org/abs/2606.30566" class="paper__link">arXiv:2606.30566 &middot; v3</a>
+        <h3 class="paper__title">Retrieval Observability Bounds on Provenance Detection for Agent Memory Poisoning: Measured Coverage and a Falsified Standalone Detector</h3>
+        <p class="paper__detail">A logged retrieval preceded every successful exfiltration (<span class="finding">0/289</span> without one), so whether memory access is logged decides what a trajectory monitor can see. My own detector failed as a standalone tool in its preregistered benign study (24.7&ndash;57.6% false positives).</p>
+        <p class="paper__links"><a href="https://github.com/junwenleong/forensic-trajectory-signatures">code &amp; artefact</a></p>
+      </article>
+
+      <article class="paper">
+        <a href="https://arxiv.org/abs/2608.28502" class="paper__link">arXiv:2608.28502 &middot; v2</a>
+        <h3 class="paper__title">Instruction Self-Arbitration Is Not a Trust Boundary: Configuration-Dependent Tool Calls and External Enforcement in LLM Agents</h3>
+        <p class="paper__detail">Trust labels inside a shared context are not an enforceable boundary: the measured execution rate runs from 1.21% to 20.2% depending on the scoring rule. An external signed-capability gate rejected every invalid record in a sandbox test.</p>
+      </article>
+    </section>
+
+    <section class="site__section">
+      <h2 class="site__section-title">What I corrected</h2>
+      <ul class="corrections">
+        <li><strong>IED v6:</strong> a memory-tool bug had corrupted the v5 frontier results. I re-collected all 29 endpoints and withdrew the claim that frontier models store the injected rule but rarely act on it.</li>
+        <li><strong>SMSR v5:</strong> fixed two detector-code defects and regenerated all 800 factorial cells; withdrew the claimed advantage of the scan martingale over KS and the confidence-gating claim.</li>
+        <li><strong>FTS v3:</strong> reversed the v2 claim that the trajectory signature is a deployable detector, after its own benign study.</li>
+        <li><strong>RWE v2:</strong> the v1 keyword &ldquo;detection&rdquo; flag mostly matched negated phrases, so v2 withdraws the reading that models detect forged authority and act anyway.</li>
+      </ul>
+    </section>
+
+    <footer class="site__footer">
+      <div class="site__contacts">
+        <a href="mailto:leongjunwen@gmail.com">email</a>
+        <a href="https://github.com/junwenleong">github</a>
+        <a href="https://linkedin.com/in/junwenleong">linkedin</a>
+        <a href="https://arxiv.org/search/?query=Jun+Wen+Leong&amp;searchtype=author">arxiv</a>
+      </div>
+      <div class="site__footer-links">
+        <a href="/cv.html">CV</a>
+      </div>
     </footer>
-  </div>
 
+  </main>
 </body>
 </html>

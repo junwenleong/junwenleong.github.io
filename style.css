@@ -1,6 +1,6 @@
 /* ============================================================
    Jun Wen Leong — Personal Site
-   Single-page thesis-first layout
+   Single-page layout
    Brand: dark, monospace, cyan = findings only, no curves/shadows
    ============================================================ */
 
@@ -204,40 +204,6 @@ a:focus-visible {
   }
 }
 
-/* Forthcoming papers */
-.paper--upcoming {
-  margin-top: 36px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-}
-
-.paper__upcoming-label {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--text-dim);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: 8px;
-}
-
-.paper__upcoming-item {
-  font-size: 0.82rem;
-  color: var(--text);
-  margin-bottom: 4px;
-  padding-left: 12px;
-  position: relative;
-}
-
-.paper__upcoming-item::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 4px;
-  height: 4px;
-  background: var(--text-dim);
-}
-
 /* Systems */
 .system {
   margin-bottom: 20px;
@@ -262,6 +228,25 @@ a:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--text-dim);
+}
+
+/* Corrections */
+.corrections {
+  list-style: none;
+}
+
+.corrections li {
+  font-size: 0.82rem;
+  color: var(--text);
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.corrections strong {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-bright);
 }
 
 /* Footer */
@@ -308,15 +293,6 @@ a:focus-visible {
 
 .site__footer-links a:hover {
   text-decoration: underline;
-}
-
-.site__experiments-link {
-  color: var(--text-dim);
-}
-
-.site__experiments-link:hover {
-  color: var(--cyan);
-  text-decoration: none;
 }
 
 /* Font size floor for metadata */
@@ -392,7 +368,6 @@ a:focus-visible {
     break-inside: avoid;
   }
 
-  .site__experiments-link,
   script {
     display: none;
   }
@@ -405,5 +380,4 @@ a:focus-visible {
 
 @media (forced-colors: active) {
   .paper__link { color: LinkText; }
-  .paper__upcoming-item::before { background: CanvasText; }
 }
